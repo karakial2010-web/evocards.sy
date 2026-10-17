@@ -400,7 +400,7 @@ h2 { margin-bottom: 14px; }
 .footer { min-height: auto; padding: 32px 20px; }
 @media (max-width: 420px) { .slide { padding: 28px 16px; } }
 
-/* ---- e.da3wa: تعديلات الزبون ---- */
+/* ---- تعديلات الزبون ---- */
 .venue-map{position:relative;display:block;width:min(90vw,420px);height:250px;margin:14px auto 6px;border-radius:16px;overflow:hidden;border:1px solid rgba(0,0,0,.12);box-shadow:0 8px 22px rgba(0,0,0,.18);background:#e9e5df}
 .venue-map iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;pointer-events:none}
 .vm-pin{position:absolute;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:46px;opacity:.55}
@@ -408,10 +408,10 @@ h2 { margin-bottom: 14px; }
 .slide .content-box p.quran-verse{font-family:'Amiri','El Messiri',serif;font-size:20px;line-height:2;margin:0 0 16px}
 .quran-verse small{display:block;font-family:'El Messiri',serif;font-size:13px;opacity:.85;margin-top:2px}
 
-/* ---- e.da3wa: خط واحد لكل دعوة ---- */
+/* ---- خط واحد لكل دعوة ---- */
 html,body,body *:not(#_f){font-family:'Amiri','Noto Naskh Arabic',serif!important}
 
-/* ---- e.da3wa: الآية (خط الرقعة) + اسم السورة — جوال ولابتوب، بدون خلفية وبنفس لون الأسماء ---- */
+/* ---- الآية (خط الرقعة) + اسم السورة — جوال ولابتوب، بدون خلفية وبنفس لون الأسماء ---- */
 body .slide .content-box p.quran-verse:not(#_f){font-family:'Aref Ruqaa','Amiri',serif!important;color:#2f3d45;text-shadow:0 1px 2px rgba(255,255,255,.75);background:none;border:0;box-shadow:none;font-size:clamp(19px,5.2vw,24px);line-height:2.1;font-weight:400;max-width:min(92vw,900px);margin:0 auto 18px;padding:0 4px;text-wrap:balance;overflow-wrap:break-word}
 body .slide .content-box p.quran-verse small:not(#_f){display:block;font-family:'Aref Ruqaa','Amiri',serif!important;font-size:clamp(14px,3.8vw,17px);line-height:1.9;font-weight:700;opacity:.95;margin-top:4px;letter-spacing:.02em}
 @media (min-width:768px){body .slide .content-box p.quran-verse:not(#_f){font-size:clamp(24px,2vw,30px);line-height:2.1;margin-bottom:26px}body .slide .content-box p.quran-verse small:not(#_f){font-size:clamp(16px,1.3vw,19px)}}
@@ -423,3 +423,10 @@ body .map-btn:not(#_f),body #rsvpForm button:not(#_f),body .vm-chip:not(#_f){
 body .vm-chip:not(#_f){font-size:14px;line-height:1.5}
 body input:not(#_f),body select:not(#_f){font-size:16px}
 @media (min-width:768px){body .map-btn:not(#_f){font-size:18px}}
+
+/* ---- v7: نفس صياغة الدعوات + الأسماء فوق الآية ---- */
+.love-note{font-size:19px;line-height:1.9;margin:0 0 6px}
+
+/* names under families */
+body .couple-sub{font-size:clamp(20px,5.4vw,28px);line-height:1.6;margin:0 0 10px;font-weight:600}
+@media (min-width:768px){body .couple-sub{font-size:30px}}
