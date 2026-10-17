@@ -545,3 +545,11 @@ body .love-note:not(#_f),body .hero .sub:not(#_f){color:#3f322e;text-shadow:0 0 
 /* names under families */
 body .couple-sub{font-size:clamp(20px,5.4vw,28px);line-height:1.6;margin:0 0 10px;font-weight:600}
 @media (min-width:768px){body .couple-sub{font-size:30px}}
+
+/* v9 tweaks */
+body .couple-sub:not(#_f){font-size:clamp(28px,7.8vw,38px);font-weight:700;line-height:1.6;color:#fffaf0;text-shadow:0 1px 3px rgba(0,0,0,.4);margin:0 0 10px}
+body .couple-sub .amp:not(#_f){color:#e6c27a;font-size:.8em}
+body .hero-date span:not(#_f){font-size:21px;font-weight:600}
+body .love-note:not(#_f){font-size:20px}
+body .hero .sub:not(#_f){font-size:20px}
+@media (min-width:768px){body .couple-sub:not(#_f){font-size:40px}body .hero-date span:not(#_f){font-size:24px}body .love-note:not(#_f),body .hero .sub:not(#_f){font-size:22px}}
